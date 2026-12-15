@@ -281,6 +281,36 @@ footer {
   font-size: 14px;
 }
 
+.gallery-section {
+  padding-top: 28px;
+  padding-bottom: 42px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.gallery-item {
+  aspect-ratio: 1;
+  margin: 0;
+  overflow: hidden;
+  background: #1c1c1c;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: border-radius 0.35s ease, transform 0.35s ease;
+}
+
+.gallery-item:hover img {
+  border-radius: 50%;
+  transform: scale(0.94);
+}
 @media (max-width: 650px) {
   .site-header {
     flex-direction: column;
